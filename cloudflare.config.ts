@@ -13,7 +13,7 @@ export default defineConfig({
       R2_PUBLIC_BASE_URL: bindings.text('https://media.example.com'),
 
       DB: bindings.d1({
-        id: '00000000-0000-4000-8000-000000000001',
+        id: '4053a977-1358-40de-9459-de3ed53ccc80',
         name: 'davao-events-db',
       }),
 

@@ -124,3 +124,5 @@ app.get('/events', async (c) => {
 // ==========================================
 
 export default app
+
+app.get('/', (c) => c.text('jeds'))
